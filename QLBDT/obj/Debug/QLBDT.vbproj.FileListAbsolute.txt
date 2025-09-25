@@ -1,0 +1,17 @@
+C:\doanvb\QLBDT\QLBDT\obj\Debug\QLBDT.vbproj.AssemblyReference.cache
+C:\doanvb\QLBDT\QLBDT\obj\Debug\QLBDT.Form1.resources
+C:\doanvb\QLBDT\QLBDT\obj\Debug\QLBDT.QLBH.resources
+C:\doanvb\QLBDT\QLBDT\obj\Debug\QLBDT.QLHĐ.resources
+C:\doanvb\QLBDT\QLBDT\obj\Debug\QLBDT.QLKH.resources
+C:\doanvb\QLBDT\QLBDT\obj\Debug\QLBDT.QLSP.resources
+C:\doanvb\QLBDT\QLBDT\obj\Debug\QLBDT.vbproj.GenerateResource.cache
+C:\doanvb\QLBDT\QLBDT\bin\Debug\QLBDT.exe.config
+C:\doanvb\QLBDT\QLBDT\bin\Debug\QLBDT.exe
+C:\doanvb\QLBDT\QLBDT\bin\Debug\QLBDT.pdb
+C:\doanvb\QLBDT\QLBDT\bin\Debug\QLBDT.xml
+C:\doanvb\QLBDT\QLBDT\obj\Debug\QLBDT.Resources.resources
+C:\doanvb\QLBDT\QLBDT\obj\Debug\QLBDT.vbproj.CoreCompileInputs.cache
+C:\doanvb\QLBDT\QLBDT\obj\Debug\QLBDT.exe
+C:\doanvb\QLBDT\QLBDT\obj\Debug\QLBDT.xml
+C:\doanvb\QLBDT\QLBDT\obj\Debug\QLBDT.pdb
+C:\doanvb\QLBDT\QLBDT\obj\Debug\QLBDT.dangnhap.resources

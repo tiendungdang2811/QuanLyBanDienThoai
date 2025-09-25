@@ -1,0 +1,252 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\doanvb\\QLBDT\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5347C1B3-D8B8-45A8-88E5-974C5332CCBC}|QLBDT\\QLBDT.vbproj|C:\\doanvb\\QLBDT\\qlbdt\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{5347C1B3-D8B8-45A8-88E5-974C5332CCBC}|QLBDT\\QLBDT.vbproj|solutionrelative:qlbdt\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5347C1B3-D8B8-45A8-88E5-974C5332CCBC}|QLBDT\\QLBDT.vbproj|C:\\doanvb\\QLBDT\\qlbdt\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{5347C1B3-D8B8-45A8-88E5-974C5332CCBC}|QLBDT\\QLBDT.vbproj|solutionrelative:qlbdt\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5347C1B3-D8B8-45A8-88E5-974C5332CCBC}|QLBDT\\QLBDT.vbproj|C:\\doanvb\\QLBDT\\qlbdt\\dangnhap.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{5347C1B3-D8B8-45A8-88E5-974C5332CCBC}|QLBDT\\QLBDT.vbproj|solutionrelative:qlbdt\\dangnhap.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5347C1B3-D8B8-45A8-88E5-974C5332CCBC}|QLBDT\\QLBDT.vbproj|C:\\doanvb\\QLBDT\\qlbdt\\qlh\u0111.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{5347C1B3-D8B8-45A8-88E5-974C5332CCBC}|QLBDT\\QLBDT.vbproj|solutionrelative:qlbdt\\qlh\u0111.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5347C1B3-D8B8-45A8-88E5-974C5332CCBC}|QLBDT\\QLBDT.vbproj|C:\\doanvb\\QLBDT\\qlbdt\\qlbh.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{5347C1B3-D8B8-45A8-88E5-974C5332CCBC}|QLBDT\\QLBDT.vbproj|solutionrelative:qlbdt\\qlbh.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5347C1B3-D8B8-45A8-88E5-974C5332CCBC}|QLBDT\\QLBDT.vbproj|C:\\doanvb\\QLBDT\\qlbdt\\qlsp.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{5347C1B3-D8B8-45A8-88E5-974C5332CCBC}|QLBDT\\QLBDT.vbproj|solutionrelative:qlbdt\\qlsp.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5347C1B3-D8B8-45A8-88E5-974C5332CCBC}|QLBDT\\QLBDT.vbproj|C:\\doanvb\\QLBDT\\qlbdt\\qlkh.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{5347C1B3-D8B8-45A8-88E5-974C5332CCBC}|QLBDT\\QLBDT.vbproj|solutionrelative:qlbdt\\qlkh.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5347C1B3-D8B8-45A8-88E5-974C5332CCBC}|QLBDT\\QLBDT.vbproj|C:\\doanvb\\QLBDT\\qlbdt\\dangnhap.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{5347C1B3-D8B8-45A8-88E5-974C5332CCBC}|QLBDT\\QLBDT.vbproj|solutionrelative:qlbdt\\dangnhap.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5347C1B3-D8B8-45A8-88E5-974C5332CCBC}|QLBDT\\QLBDT.vbproj|C:\\doanvb\\QLBDT\\qlbdt\\qlsp.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{5347C1B3-D8B8-45A8-88E5-974C5332CCBC}|QLBDT\\QLBDT.vbproj|solutionrelative:qlbdt\\qlsp.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5347C1B3-D8B8-45A8-88E5-974C5332CCBC}|QLBDT\\QLBDT.vbproj|C:\\doanvb\\QLBDT\\qlbdt\\qlh\u0111.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{5347C1B3-D8B8-45A8-88E5-974C5332CCBC}|QLBDT\\QLBDT.vbproj|solutionrelative:qlbdt\\qlh\u0111.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5347C1B3-D8B8-45A8-88E5-974C5332CCBC}|QLBDT\\QLBDT.vbproj|C:\\doanvb\\QLBDT\\qlbdt\\qlkh.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{5347C1B3-D8B8-45A8-88E5-974C5332CCBC}|QLBDT\\QLBDT.vbproj|solutionrelative:qlbdt\\qlkh.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5347C1B3-D8B8-45A8-88E5-974C5332CCBC}|QLBDT\\QLBDT.vbproj|C:\\doanvb\\QLBDT\\qlbdt\\form1.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{5347C1B3-D8B8-45A8-88E5-974C5332CCBC}|QLBDT\\QLBDT.vbproj|solutionrelative:qlbdt\\form1.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5347C1B3-D8B8-45A8-88E5-974C5332CCBC}|QLBDT\\QLBDT.vbproj|C:\\doanvb\\QLBDT\\qlbdt\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{5347C1B3-D8B8-45A8-88E5-974C5332CCBC}|QLBDT\\QLBDT.vbproj|solutionrelative:qlbdt\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5347C1B3-D8B8-45A8-88E5-974C5332CCBC}|QLBDT\\QLBDT.vbproj|C:\\doanvb\\QLBDT\\qlbdt\\qlbh.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{5347C1B3-D8B8-45A8-88E5-974C5332CCBC}|QLBDT\\QLBDT.vbproj|solutionrelative:qlbdt\\qlbh.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "QLSP.vb",
+              "DocumentMoniker": "C:\\doanvb\\QLBDT\\QLBDT\\QLSP.vb",
+              "RelativeDocumentMoniker": "QLBDT\\QLSP.vb",
+              "ToolTip": "C:\\doanvb\\QLBDT\\QLBDT\\QLSP.vb",
+              "RelativeToolTip": "QLBDT\\QLSP.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAB6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-24T10:28:44.12Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "QLSP.vb [Design]",
+              "DocumentMoniker": "C:\\doanvb\\QLBDT\\QLBDT\\QLSP.vb",
+              "RelativeDocumentMoniker": "QLBDT\\QLSP.vb",
+              "ToolTip": "C:\\doanvb\\QLBDT\\QLBDT\\QLSP.vb [Design]",
+              "RelativeToolTip": "QLBDT\\QLSP.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-24T01:10:40.362Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "QLBH.vb",
+              "DocumentMoniker": "C:\\doanvb\\QLBDT\\QLBDT\\QLBH.vb",
+              "RelativeDocumentMoniker": "QLBDT\\QLBH.vb",
+              "ToolTip": "C:\\doanvb\\QLBDT\\QLBDT\\QLBH.vb",
+              "RelativeToolTip": "QLBDT\\QLBH.vb",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAwwEwAAAB9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-24T10:47:27.891Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "QLH\u0110.vb [Design]",
+              "DocumentMoniker": "C:\\doanvb\\QLBDT\\QLBDT\\QLH\u0110.vb",
+              "RelativeDocumentMoniker": "QLBDT\\QLH\u0110.vb",
+              "ToolTip": "C:\\doanvb\\QLBDT\\QLBDT\\QLH\u0110.vb [Design]",
+              "RelativeToolTip": "QLBDT\\QLH\u0110.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-24T03:39:05.239Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.vb",
+              "DocumentMoniker": "C:\\doanvb\\QLBDT\\QLBDT\\Form1.vb",
+              "RelativeDocumentMoniker": "QLBDT\\Form1.vb",
+              "ToolTip": "C:\\doanvb\\QLBDT\\QLBDT\\Form1.vb",
+              "RelativeToolTip": "QLBDT\\Form1.vb",
+              "ViewState": "AgIAABoAAAAAAAAAAAAswCIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-24T09:20:57.199Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "dangnhap.vb [Design]",
+              "DocumentMoniker": "C:\\doanvb\\QLBDT\\QLBDT\\dangnhap.vb",
+              "RelativeDocumentMoniker": "QLBDT\\dangnhap.vb",
+              "ToolTip": "C:\\doanvb\\QLBDT\\QLBDT\\dangnhap.vb [Design]",
+              "RelativeToolTip": "QLBDT\\dangnhap.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-25T07:30:33.081Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "QLH\u0110.vb",
+              "DocumentMoniker": "C:\\doanvb\\QLBDT\\QLBDT\\QLH\u0110.vb",
+              "RelativeDocumentMoniker": "QLBDT\\QLH\u0110.vb",
+              "ToolTip": "C:\\doanvb\\QLBDT\\QLBDT\\QLH\u0110.vb",
+              "RelativeToolTip": "QLBDT\\QLH\u0110.vb",
+              "ViewState": "AgIAAG0AAAAAGRY4GBYcwHkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-25T10:40:07.128Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.vb [Design]",
+              "DocumentMoniker": "C:\\doanvb\\QLBDT\\QLBDT\\Form1.vb",
+              "RelativeDocumentMoniker": "QLBDT\\Form1.vb",
+              "ToolTip": "C:\\doanvb\\QLBDT\\QLBDT\\Form1.vb [Design]",
+              "RelativeToolTip": "QLBDT\\Form1.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-23T13:19:03.229Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "QLKH.vb",
+              "DocumentMoniker": "C:\\doanvb\\QLBDT\\QLBDT\\QLKH.vb",
+              "RelativeDocumentMoniker": "QLBDT\\QLKH.vb",
+              "ToolTip": "C:\\doanvb\\QLBDT\\QLBDT\\QLKH.vb",
+              "RelativeToolTip": "QLBDT\\QLKH.vb",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAuwEgAAAB9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-24T10:39:00.631Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "dangnhap.vb",
+              "DocumentMoniker": "C:\\doanvb\\QLBDT\\QLBDT\\dangnhap.vb",
+              "RelativeDocumentMoniker": "QLBDT\\dangnhap.vb",
+              "ToolTip": "C:\\doanvb\\QLBDT\\QLBDT\\dangnhap.vb",
+              "RelativeToolTip": "QLBDT\\dangnhap.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAABoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-25T07:53:55.298Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "QLKH.vb [Design]",
+              "DocumentMoniker": "C:\\doanvb\\QLBDT\\QLBDT\\QLKH.vb",
+              "RelativeDocumentMoniker": "QLBDT\\QLKH.vb",
+              "ToolTip": "C:\\doanvb\\QLBDT\\QLBDT\\QLKH.vb [Design]",
+              "RelativeToolTip": "QLBDT\\QLKH.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-24T01:10:33.471Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Form1.resx",
+              "DocumentMoniker": "C:\\doanvb\\QLBDT\\QLBDT\\Form1.resx",
+              "RelativeDocumentMoniker": "QLBDT\\Form1.resx",
+              "ToolTip": "C:\\doanvb\\QLBDT\\QLBDT\\Form1.resx",
+              "RelativeToolTip": "QLBDT\\Form1.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-09-24T16:42:51.295Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Form1.Designer.vb",
+              "DocumentMoniker": "C:\\doanvb\\QLBDT\\QLBDT\\Form1.Designer.vb",
+              "RelativeDocumentMoniker": "QLBDT\\Form1.Designer.vb",
+              "ToolTip": "C:\\doanvb\\QLBDT\\QLBDT\\Form1.Designer.vb",
+              "RelativeToolTip": "QLBDT\\Form1.Designer.vb",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAuwH4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-24T16:43:01.513Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "QLBH.vb [Design]",
+              "DocumentMoniker": "C:\\doanvb\\QLBDT\\QLBDT\\QLBH.vb",
+              "RelativeDocumentMoniker": "QLBDT\\QLBH.vb",
+              "ToolTip": "C:\\doanvb\\QLBDT\\QLBDT\\QLBH.vb [Design]",
+              "RelativeToolTip": "QLBDT\\QLBH.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-24T03:52:48.752Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
